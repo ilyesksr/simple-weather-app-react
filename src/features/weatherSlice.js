@@ -1,6 +1,7 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
+// i now that this api key must be private (in a env file) but this is just for practice
 const API_KEY = "651d2235dccfc41731ca6c69e79ce9ae";
 
 export const fetchWeatherByCoords = createAsyncThunk(
